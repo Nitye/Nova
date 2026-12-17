@@ -1,5 +1,11 @@
 __pycache__/
 *.py[cod]
+
+# Local SQLite databases (contain user accounts)
+instance/
+*.db
+*.sqlite3
+
 .venv/
 venv/
 .vscode/
