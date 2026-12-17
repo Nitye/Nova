@@ -29,6 +29,7 @@ A socket server runs the game and serialises the game state to each client with 
 | `client.py` | Terminal client: connects to the server, shows your cards/bank and prompts for actions |
 | `initial-version/` | The original single-window version (all players in one terminal) |
 | `test/` | Scratch scripts used while developing |
+| `socket-prototype/` | The first socket test bench (Dec 2023), built with dummy player objects before networking was added to the game |
 
 ### Running
 
@@ -94,4 +95,4 @@ Then open `http://127.0.0.1:5000`. The SQLite database is created automatically 
 
 ## History
 
-The web version was originally developed in a separate repository (`Flask`) and merged in here with its commit history preserved.
+The socket prototype (`Python-Sockets`) and the web version (`Flask`) were originally developed in separate repositories and merged in here with their commit histories preserved.
